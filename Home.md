@@ -8,10 +8,15 @@ Following (but not limited) languagues are supported: Python,C/C++,Java.
 # Features
 
 1) Find callers/callees of a function.
+
 All key shortcuts below can be used in both Sublime Text and the visualization window.
+
 Press Alt+G to show the function/variable/class under the cursor in CodeAtlas.
+
 Press Alt+V to show callees of current function.
+
 Press Alt+C to show callers of current function.
+
 ![findCallerCallee](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010116504-1778915963.gif)
 Each function is represented as a green disc in the atlas. Size of the disc indicates lines of the function. The fan shape on the left of the disc indicates number of callers, and the one on the right indicates number of callees. In the figure below, there are much more callers of the function "isinstance" then that of "selectOneItem". The fan shape can warn you not to show too much callers/callees, which will totally change the figure.
 The numbers on the gray lines indicate call order.
