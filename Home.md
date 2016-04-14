@@ -7,7 +7,7 @@ Following (but not limited) languagues are supported: Python,C/C++,Java.
 
 # Features
 
-1. Find callers/callees of a function.
+1) Find callers/callees of a function.
 All key shortcuts below can be used in both Sublime Text and the visualization window.
 Press Alt+G to show the function/variable/class under the cursor in CodeAtlas.
 Press Alt+V to show callees of current function.
@@ -18,7 +18,7 @@ The numbers on the gray lines indicate call order.
 
 ![fan](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010118535-529466807.png)
 
-2. Find Members of a class.
+2) Find Members of a class.
 Press Alt+M the find members of a class.
 
 ![member](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010121457-2132924736.gif)
@@ -31,22 +31,22 @@ Each class is represented as a blue disc. Also, Size of the disc indicates lines
 
 ![class](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010123410-149253013.png)
 
-3. Find references of a variable/function. 
+3) Find references of a variable/function. 
 Press Alt+U the find all references.
 
 ![ref](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010123973-1857652329.gif)
 
-4. Explore call graph.
+4) Explore call graph.
 Press Alt + ↑/↓/←/→ to explore through the graph.
 You can select a nearby node(function/class/variable) or edge(function call/variable definition/function definitio) by pressing Alt + ↑/↓/←/→. The most likely node/edge will be selected and Sublime Editor will jump to corresponding code.
 ![explore](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415011621613-684094086.gif)
-5. Delete an unused function/class/variable
+5) Delete an unused function/class/variable
 Press Alt+Delete to delete current selected function/class/variable.
 ![delete](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415011630098-1177186366.gif)
-6. Find all call paths between two nodes.
+6) Find all call paths between two nodes.
 In the visualization window, using mouse middle button to drag function A to B, then all call paths from function A to B will be shown.
 ![callpath](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415011632613-1746787122.gif)
-7. Use mouse to select/drag/zoom in the visualization window directly.
+7) Use mouse to select/drag/zoom in the visualization window directly.
 ![mouse](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415011638488-1273027200.gif)
 
 # Setup
