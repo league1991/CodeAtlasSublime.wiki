@@ -6,7 +6,8 @@ Following (but not limited) languagues are supported: Python,C/C++,Java.
 ![interface](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010051066-465162698.png)
 
 # Features
-1.Find callers/callees of a function.
+
+1. Find callers/callees of a function.
 All key shortcuts below can be used in both Sublime Text and the visualization window.
 Press Alt+G to show the function/variable/class under the cursor in CodeAtlas.
 Press Alt+V to show callees of current function.
