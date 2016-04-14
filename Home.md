@@ -14,17 +14,27 @@ Press Alt+C to show callers of current function.
 ![findCallerCallee](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010116504-1778915963.gif)
 Each function is represented as a green disc in the atlas. Size of the disc indicates lines of the function. The fan shape on the left of the disc indicates number of callers, and the one on the right indicates number of callees. In the figure below, there are much more callers of the function "isinstance" then that of "selectOneItem". The fan shape can warn you not to show too much callers/callees, which will totally change the figure.
 The numbers on the gray lines indicate call order.
+
 ![fan](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010118535-529466807.png)
+
 2. Find Members of a class.
 Press Alt+M the find members of a class.
+
 ![member](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010121457-2132924736.gif)
+
 Each member variable is represented as a pink disc in the atlas.
+
 ![var](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010123160-1903563616.png)
+
 Each class is represented as a blue disc. Also, Size of the disc indicates lines of the class.
+
 ![class](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010123410-149253013.png)
+
 3. Find references of a variable/function. 
 Press Alt+U the find all references.
+
 ![ref](http://images2015.cnblogs.com/blog/511610/201604/511610-20160415010123973-1857652329.gif)
+
 4. Explore call graph.
 Press Alt + ↑/↓/←/→ to explore through the graph.
 You can select a nearby node(function/class/variable) or edge(function call/variable definition/function definitio) by pressing Alt + ↑/↓/←/→. The most likely node/edge will be selected and Sublime Editor will jump to corresponding code.
